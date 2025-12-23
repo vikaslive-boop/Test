@@ -1,0 +1,56 @@
+{
+  "name": "DBMCI One - Faculty Analytics",
+  "short_name": "DBMCI One",
+  "description": "Premium analytics dashboard for DBMCI 360 - Track attendance, engagement, and faculty appreciation",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#030303",
+  "theme_color": "#6366f1",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "dbmci-one-logo.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "dbmci-one-logo.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Attendance Dashboard",
+      "short_name": "Attendance",
+      "description": "View attendance analytics",
+      "url": "/?page=attendance",
+      "icons": [{ "src": "dbmci-one-logo.png", "sizes": "192x192" }]
+    },
+    {
+      "name": "Faculty Hub",
+      "short_name": "Faculty",
+      "description": "View faculty appreciations",
+      "url": "/?page=faculty",
+      "icons": [{ "src": "dbmci-one-logo.png", "sizes": "192x192" }]
+    },
+    {
+      "name": "Issues Tracker",
+      "short_name": "Issues",
+      "description": "Track live class issues",
+      "url": "/?page=issues",
+      "icons": [{ "src": "dbmci-one-logo.png", "sizes": "192x192" }]
+    }
+  ],
+  "categories": ["education", "analytics", "productivity"],
+  "screenshots": [
+    {
+      "src": "dbmci-one-logo.png",
+      "sizes": "540x720",
+      "type": "image/png",
+      "form_factor": "narrow"
+    }
+  ]
+}
